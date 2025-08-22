@@ -1,0 +1,28 @@
+nombreMascota = "Turus"
+edad = 4
+nombreDueño = "Samantha"
+
+#----------------concatenacion----------------
+print(nombreDueño + " tiene un gato llamado " + nombreMascota + " que tiene " , edad ," años")
+
+#----------------repeticion-----------------
+saludo = "Bienvenidos " 
+
+print(saludo *2, "\n chicos y chicas")
+
+#---------------Indexacion-----------------
+print(nombreDueño[5])
+print(nombreDueño[3], nombreMascota[-2])
+
+#..............................Input........................................
+
+mensaje = "electiva - python"
+print(mensaje.upper())
+print(mensaje.lower())
+print(mensaje.title())
+print(mensaje.strip())
+print(mensaje.replace("-",""))
+print(mensaje.replace("electiva","ELECTIVA"))
+print(mensaje.replace("- python","finalizada"))
+print(nombreDueño.__len__())
+print(mensaje)
